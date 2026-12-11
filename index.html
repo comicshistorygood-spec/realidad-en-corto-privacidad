@@ -95,6 +95,16 @@ seguridad de Google: <a href="https://security.google.com/settings/security/perm
 Al revocarlo, la Herramienta deja de poder subir vídeos. Para solicitar la eliminación de cualquier dato almacenado, escribe a
 la dirección de contacto indicada abajo.</p>
 
+<h2>TikTok</h2>
+<p>La Herramienta también puede enviar los vídeos del titular a su propia cuenta de TikTok (<code>@realidadencortooficial</code>)
+mediante la <strong>Content Posting API de TikTok</strong>. Con la autorización del titular se solicitan los ámbitos
+<code>user.info.basic</code> (identificar la cuenta autorizada) y <code>video.upload</code> (enviar el vídeo como borrador a la
+bandeja de la aplicación, donde el titular lo revisa y publica); <code>video.publish</code> solo si activa la publicación
+directa. Solo se tratan los tokens OAuth del titular, el archivo de vídeo, su texto y el identificador y estado de la subida.
+No se recopilan datos de otros usuarios de TikTok ni se comparten datos con terceros. Los tokens se guardan en el servidor
+privado del titular y se eliminan al revocar el acceso (en TikTok: Ajustes y privacidad → Seguridad → Permisos de aplicaciones).
+<a href="terms.html">Condiciones del Servicio</a>.</p>
+
 <h2>9. Menores</h2>
 <p>La Herramienta no está dirigida a menores ni la usan menores. No trata datos de ningún usuario distinto del titular.</p>
 
@@ -150,6 +160,15 @@ published videos is kept while the channel exists. API data is kept no longer th
 <a href="https://developers.google.com/youtube/terms/developer-policies">YouTube API Services Developer Policies</a>. Access can be revoked at any time at
 <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
 To request deletion of any stored data, contact the address below.</p>
+
+<h2>TikTok</h2>
+<p>The Tool can also send the owner's videos to the owner's own TikTok account (<code>@realidadencortooficial</code>) through the
+<strong>TikTok Content Posting API</strong>. With the owner's authorization it requests <code>user.info.basic</code> (identify the
+authorized account) and <code>video.upload</code> (send the video as a draft to the TikTok inbox, where the owner reviews and posts
+it); <code>video.publish</code> only if direct posting is enabled. It only processes the owner's OAuth tokens, the video file, its
+caption, and the upload id and status. It collects no data about other TikTok users and shares nothing with third parties. Tokens
+are stored on the owner's private server and deleted when access is revoked (TikTok: Settings and privacy → Security → App
+permissions). <a href="terms.html">Terms of Service</a>.</p>
 
 <h2>6. Contact</h2>
 <p>Carlos Enrique Perez Rodriguez — <a href="mailto:comicshistorygood@gmail.com">comicshistorygood@gmail.com</a></p>
